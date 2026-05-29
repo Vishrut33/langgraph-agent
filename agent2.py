@@ -4,7 +4,7 @@ from langchain_groq import ChatGroq
 from typing import TypedDict, List
 import os
 
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = "your-groq-api-key"
 
 # ── State ─────────────────────────────────────────────────
 class AgentState(TypedDict):
